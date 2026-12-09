@@ -20,7 +20,7 @@ img{max-width:100%}
 :root{color-scheme:light;--bg:#F3EFFA;--card:#FFFFFF;--ink:#1E1233;--sub:#5E5175;--line:#E2DAF0;--pri:#4F2A8A;--on:#FFFFFF;--pill:#EDE5FA;--band:#2B1650;--err:#B3261E}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
 .top{background:linear-gradient(160deg,#2B1650,#4A2585);color:#F4EEFF;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 18px);padding-bottom:18px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .top .in,.wrap{max-width:480px;margin:0 auto}
 .top .in{display:flex;justify-content:space-between;align-items:center;gap:12px}
